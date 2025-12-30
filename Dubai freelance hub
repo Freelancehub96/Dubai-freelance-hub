@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dubai Freelance Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dubai Freelance Hub provides UAE freelance permits, business setup, visas, VAT registration and document attestation.">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: #0f2a44;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #0f2a44;
+            margin-bottom: 15px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        ul li {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .cta {
+            background: #0f2a44;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        .cta a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #25D366;
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+        .contact {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            background: #e9ecf1;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dubai Freelance Hub</h1>
+    <p>Your trusted partner for UAE Freelance & Business Solutions</p>
+</header>
+
+<section>
+    <h2>Our Services</h2>
+    <ul>
+        <li>UAE Freelance Permit (2 Year)</li>
+        <li>New Business Setup in UAE</li>
+        <li>Family Visa Processing</li>
+        <li>Golden Visa Processing</li>
+        <li>VAT & Corporate Tax Registration</li>
+        <li>Document Attestation & Verification</li>
+    </ul>
+</section>
+
+<section class="cta">
+    <h2>Start Your UAE Journey Today</h2>
+    <p>Quick process • Transparent pricing • Expert guidance</p>
+    <a href="https://wa.me/971551073935" target="_blank">
+        WhatsApp Us Now
+    </a>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <div class="contact">
+        <p><strong>WhatsApp:</strong> +971 55 107 3935</p>
+        <p><strong>Email:</strong> consult.bizsetup@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Dubai Freelance Hub. All Rights Reserved.
+</footer>
+
+</body>
+</html>
